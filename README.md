@@ -1,80 +1,46 @@
-<!-- HEADER -->
-<h1 align="center">Hey there 👋, I'm Hiran Das</h1>
-<p align="center">
-  <b>Break💥. Learn📚. Build better🏗️ | Advocate for the AI-native Engineering era</b>
-</p>
+# Hiran Das
 
-<div align="center">
-  <a href="https://strictbytes.hashnode.dev/" target="_blank"><img src="https://img.shields.io/badge/Blog-Strictbytes-2962ff?style=flat&logo=hashnode&logoColor=white" alt="StrictBytes Blog" /></a>
-  <a href="https://x.com/hirandas2610" target="_blank"><img src="https://img.shields.io/badge/X-@hirandas2610-000000?style=flat&logo=twitter&logoColor=white" alt="X/Twitter" /></a>
-  <a href="https://linkedin.com/in/hirandas2610" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-hirandas2610-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/hirandas2610"><img src="https://img.shields.io/badge/Email-hirandas@protonmail.com-red?style=flat&logo=gmail&logoColor=white" alt="mailto:hirandas@protonmail.com" /></a>
-  <a href="https://github.com/hirandas2610"><img src="https://komarev.com/ghpvc/?username=hirandas2610&style=flat-square&color=blue" alt="Profile Views" /></a>
-</div>
+**Principal Engineer · Systems, infrastructure, and developer tools**
 
----
+I have 13+ years in software engineering and enjoy solving problems, from designing systems to automating the infrastructure that runs them. I build open-source projects and welcome collaboration.
 
-## 🧑‍💻 My Journey in a Nutshell
+[Blog](https://strictbytes.hashnode.dev/) · [LinkedIn](https://www.linkedin.com/in/hirandas2610) · [X](https://twitter.com/hirandas2610)
 
-- 12+ years in tech
-   - Telecom 📶, Software💻, Networking🛜
-   - Frontend🎨, Backend </>, Automation⚙️
-   - Cloud☁️, API🔌, CI/CD🔄, Tech Documentation📝
+## 🛠️ Open-source projects
 
----
+- [**Qy2kClock**](https://github.com/hirandas2610/qy2kclock) — A dashboard that models when quantum computers could threaten RSA-2048 and NIST P-256, shows the evidence behind forecast changes, and tracks post-quantum readiness.
+- [**Seek**](https://github.com/hirandas2610/seek) — An ecosystem for working with AI agents in your terminal.
 
-## 🛠️ Tech Stack
+## 💻 Skills
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-181717?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-181717?style=flat&logo=typescript)
-![Python](https://img.shields.io/badge/-Python-181717?style=flat&logo=python)
-![Rust](https://img.shields.io/badge/-Rust-181717?style=flat&logo=rust)
-![React](https://img.shields.io/badge/-React-181717?style=flat&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-181717?style=flat&logo=next.js)
-![Node.js](https://img.shields.io/badge/-Node.js-181717?style=flat&logo=node.js)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-181717?style=flat&logo=tailwindcss)
-![MongoDB](https://img.shields.io/badge/-MongoDB-181717?style=flat&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-181717?style=flat&logo=postgresql)
-![Docker](https://img.shields.io/badge/-Docker-181717?style=flat&logo=docker)
-![Git](https://img.shields.io/badge/-Git-181717?style=flat&logo=git)
-![Linux](https://img.shields.io/badge/-Linux-181717?style=flat&logo=linux)
+| Area | Skills |
+| --- | --- |
+| Languages | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-7B5C00?style=flat-square&logo=javascript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-8B4513?style=flat-square&logo=rust&logoColor=white) |
+| Frontend | ![React](https://img.shields.io/badge/React-087E8B?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white) |
+| Backend | ![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-4B3D37?style=flat-square&logo=bun&logoColor=white) |
+| Databases | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| Cloud & Infrastructure | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OCI](https://img.shields.io/badge/OCI-C74634?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white) |
+| Virtualization & Server Management | ![ESXi](https://img.shields.io/badge/ESXi-607078?style=flat-square) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Cockpit](https://img.shields.io/badge/Cockpit-376A99?style=flat-square) |
+| Engineering | System design, automation, infrastructure development, AI agent development |
 
----
+## 🔭 Current focus
 
-## ✨ What I'm Up To
+- Building high-performance applications in Rust
+- Exploring crypto and blockchain technologies
+- Developing AI agent harnesses and tools
 
-- 🧪 Exploring the intersection of AI and developer tools
-- 📝 Publishing insights for the new wave of engineers at [StrictBytes Blog](https://strictbytes.hashnode.dev)
-- 💡 Connecting and collaborating with forward-thinking technologists
-- 👀 Open to projects, partnerships, and conversations about AI, productivity, and future trends
-
----
-
-## 🌱 Current Obsessions
-
-Agentic AI👾, Web3🌐, Crypto ₿, Stock Market📈 and transitioning to an AI-first dev approach🧠
-
----
-
-## 📈 GitHub Stats
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hirandas2610&theme=react&show_icons=true&hide_border=true&count_private=true" alt="hirandas2610's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=hirandas2610&theme=react&hide_border=true&count_private=true" alt="hirandas2610's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hirandas2610&theme=react&show_icons=true&hide_border=true&layout=compact&count_private=true" alt="hirandas2610's GitHub Stats" />
+  <a href="https://github.com/hirandas2610#contributions">
+    <img src="https://ghchart.rshah.org/2563eb/hirandas2610" alt="GitHub contribution calendar for Hiran Das">
+  </a>
 </p>
 
-
-
----
-
-## 🔧 Currently Working on a Special Project
 <p align="center">
-  <a href="https://strictbytes.hashnode.dev/welcome-to-strictbytes-a-developers-hub-for-the-ai-age" target="_blank"><img src="Logo_1600x400_Banner.png" alt="Strictbytes logo" /></a><br>
+  <a href="https://github.com/hirandas2610">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hirandas2610&amp;theme=transparent" alt="GitHub statistics for Hiran Das">
+  </a>
 </p>
-<h3 align="center">it's loading⏳ ....</h3>
 
----
-
-> _🤝 Connect with me & let’s shape the future of development for the AI age. Connect, collaborate, and let's build what’s next together!_
-
+[View contribution history on GitHub](https://github.com/hirandas2610#contributions)
